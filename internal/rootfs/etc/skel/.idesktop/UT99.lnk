@@ -1,0 +1,10 @@
+table Icon
+  Caption: UT99
+  CaptionTip: Unreal Tournament 99
+  Command: /usr/local/games/ut99/ut
+  Icon: /usr/share/icons/ut99.png
+  X: 38
+  Y: 322
+  Width: 48
+  Height: 48
+end

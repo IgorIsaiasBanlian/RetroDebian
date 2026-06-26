@@ -1,0 +1,10 @@
+table Icon
+  Caption: Text Edit
+  CaptionTip: Open leafpad
+  Command: leafpad
+  Icon: /usr/share/icons/gnome/48x48/apps/text-editor.png
+  X: 38
+  Y: 162
+  Width: 48
+  Height: 48
+end

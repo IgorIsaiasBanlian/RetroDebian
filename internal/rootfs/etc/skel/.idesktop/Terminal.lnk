@@ -1,0 +1,10 @@
+table Icon
+  Caption: Terminal
+  CaptionTip: Open a new terminal
+  Command: urxvt
+  Icon: /usr/share/icons/gnome/48x48/apps/gnome-terminal.png
+  X: 38
+  Y: 242
+  Width: 48
+  Height: 48
+end

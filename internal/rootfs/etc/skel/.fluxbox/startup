@@ -1,0 +1,13 @@
+fbsetroot -f /usr/share/wallpapers/retrodebian.jpg
+
+numlockx on
+
+idesk &
+unclutter -idle 2 &
+wmnd &
+wmmixer -w &
+wmcpuload -bl -lc rgb:80/B0/A0 &
+wmmemload -bl -lc rgb:80/B0/A0 &
+xscreensaver &
+#exec /usr/bin/fluxbox -log "$HOME/.fluxbox/log"
+exec /usr/bin/fluxbox

@@ -1,0 +1,10 @@
+table Icon
+  Caption: v2-tmu-memtester
+  CaptionTip: Voodoo 2 Diag
+  Command: urxvt -e sh -c '/usr/local/bin/v2-tmu-memtester --help; exec bash'
+  Icon: /usr/share/icons/gnome/48x48/devices/gnome-dev-memory.png
+  X: 38
+  Y: 402
+  Width: 48
+  Height: 48
+end

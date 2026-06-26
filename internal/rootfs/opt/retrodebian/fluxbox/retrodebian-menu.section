@@ -1,0 +1,26 @@
+[submenu] (RetroDebian) </usr/share/icons/gnome/24x24/apps/gnome-favorites.png>
+    [exec] (Terminal) {urxvt} </usr/share/icons/gnome/24x24/apps/gnome-terminal.png>
+    [exec] (Terminal (root\)) {gksu urxvt} </usr/share/icons/gnome/24x24/apps/gnome-terminal.png>
+    [exec] (Files) {pcmanfm} </usr/share/icons/gnome/32x32/apps/file-manager.png>
+    [exec] (Text Editor) {leafpad} </usr/share/icons/gnome/24x24/apps/text-editor.png>
+    [exec] (Task Manager) {urxvt -e htop} </usr/share/icons/gnome/24x24/apps/gnome-monitor.png>
+    [exec] (Samba Mount) {LinNeighborhood} </usr/share/icons/LinNeighborhood.xpm>
+    [exec] (Archives) {xarchiver} </usr/share/icons/xarchiver.png>
+    [separator]
+    [exec] (xeji) {xeji} </usr/share/icons/gnome/48x48/apps/eyes.png>
+    [separator]
+    [submenu] (Resolution) </usr/share/icons/gnome/24x24/apps/gnome-monitor.png>
+        [exec] (640x480) {/opt/retrodebian/bin/set-resolution 640x480} 
+        [exec] (800x600) {/opt/retrodebian/bin/set-resolution 800x600}
+        [exec] (1024x768) {/opt/retrodebian/bin/set-resolution 1024x768}
+    [end]
+    [submenu] (Games) </usr/share/icons/gnome/24x24/apps/gnome-joystick.png>
+        [exec] (ut99) {/usr/local/games/ut99/ut} </usr/share/icons/ut99.png>
+    [end]
+    [submenu] (Tools) </usr/share/icons/gnome/24x24/apps/gnome-control-center.png>
+    [end]
+    [submenu] (Diags) </usr/share/icons/gnome/24x24/apps/gnome-cpu.png>
+        [exec] (v2-tmu-memtester) {urxvt -e sh -c '/usr/local/bin/v2-tmu-memtester --help; exec bash'}
+    [end]
+[end]
+[separator]

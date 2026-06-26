@@ -1,0 +1,10 @@
+session.styleFile: /usr/share/fluxbox/styles/BlueNight
+session.menuFile: /var/run/retrodebian/final-fluxbox-menu
+session.screen0.rootCommand: Esetroot /usr/share/wallpapers/retrodebian.jpg
+session.screen0.menu.alpha: 128
+session.configVersion: 1
+menu.frame.font: Sans-9
+menu.title.font: Sans:bold-9
+toolbar.clock.font: Sans-9
+toolbar.workspace.font: Sans-9
+window.font: Sans-9

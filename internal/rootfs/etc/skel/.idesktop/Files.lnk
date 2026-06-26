@@ -1,0 +1,10 @@
+table Icon
+  Caption: Files
+  CaptionTip: Open files browser (pcmanfm)
+  Command: pcmanfm
+  Icon: /usr/share/icons/gnome/48x48/apps/drawer.png
+  X: 38
+  Y: 2
+  Width: 48
+  Height: 48
+end

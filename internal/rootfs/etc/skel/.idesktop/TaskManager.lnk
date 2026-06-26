@@ -1,0 +1,10 @@
+table Icon
+  Caption: Task Manager
+  CaptionTip: Open htop
+  Command: urxvt -e htop
+  Icon: /usr/share/icons/gnome/48x48/apps/gnome-monitor.png
+  X: 38
+  Y: 82
+  Width: 48
+  Height: 48
+end

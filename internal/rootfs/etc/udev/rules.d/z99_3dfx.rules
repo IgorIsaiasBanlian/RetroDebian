@@ -1,0 +1,1 @@
+SUBSYSTEM=="3dfx", KERNEL=="3dfx", NAME="3dfx", MODE="0666" 
