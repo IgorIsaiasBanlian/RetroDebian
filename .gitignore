@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/python.env
+
+# Build workdirs
+/live/*
+!/live/.gitkeep
+
+/artifacts/features/*
+!/artifacts/features/.gitkeep
+/artifacts/bases/*
+!/artifacts/bases/.gitkeep
+/artifacts/profiles/*
+!/artifacts/profiles/.gitkeep
+
+# Optional final outputs
+/outputs/*
+!/outputs/.gitkeep
+
+# Local env / debug
+.env
+.env.*
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

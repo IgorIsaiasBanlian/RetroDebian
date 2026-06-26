@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RetroDebian: debug run-local (demo, fake legacy)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/builder/py/orchestrate.py",
+      "args": ["run", "--profile", "demo", "--fake-legacy"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "env": {"PYTHONPATH": "${workspaceFolder}/builder/py"}
+    },
+    {
+      "name": "RetroDebian: debug validate",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/builder/py/orchestrate.py",
+      "args": ["validate"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "env": {"PYTHONPATH": "${workspaceFolder}/builder/py"}
+    }
+  ]
+}

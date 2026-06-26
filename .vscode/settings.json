@@ -1,0 +1,6 @@
+{
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/builder/py"
+  ],
+  "python.envFile": "${workspaceFolder}/.vscode/python.env"
+}
